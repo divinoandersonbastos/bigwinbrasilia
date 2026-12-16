@@ -152,6 +152,9 @@ export default function Home() {
         <div className="absolute inset-0 bg-background/80 backdrop-blur-sm" />
         <div className="container relative py-12 md:py-16">
           <div className="max-w-2xl">
+            <p className="font-mono text-xs md:text-sm uppercase tracking-[0.25em] text-primary mb-3">
+              BigWin Brasília
+            </p>
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
               Gerador Lotofácil
               <span className="block text-primary">18 → 6 Jogos</span>
